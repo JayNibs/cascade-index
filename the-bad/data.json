@@ -340,6 +340,45 @@
     "P3": "No change; carried forward. Vals AI (Nov 17) reported that frontier models flagged civilians as targets in simulated scenarios; this is a lab test. No new targeting use or autonomous weapons release decision dated in the window was found.",
     "P4": "No change; carried forward. The European Commission incident (confirmed Nov 19) and a Java flaw reported as found with an AI coding agent (CVE-2026-114938, Nov 18) fit the existing score. No in-the-wild autonomous exploitation of infrastructure is reported, so the 90 anchor is not met."
    }
+  },
+  {
+   "date": "2026-11-30",
+   "roots": {
+    "C1": 90,
+    "C2": 85,
+    "C3": 90,
+    "C4": 65,
+    "E1": 45,
+    "E2": 35,
+    "E3": 70,
+    "E4": 65,
+    "K1": 60,
+    "K2": 70,
+    "K3": 50,
+    "K4": 70,
+    "P1": 95,
+    "P2": 80,
+    "P3": 75,
+    "P4": 88
+   },
+   "notes": {
+    "C1": "No change; carried forward. Epoch's ECI data file (read Nov 30) lists Fable 5.2 at 173.2 as the top score, Gemini 4 Neon at 171.8 and GPT-6.2 Astra at 171.6; no new frontier record and no METR measured horizon in the window. MirrorCode still reports no target solved at 100 percent.",
+    "C2": "No change; carried forward. No benchmark saturation measurement dated in the window was found. The Lean and Mathlib maintainers certified a formal proof of the Riemann Hypothesis (Nov 21); it is not a benchmark result and the AI role in it was not confirmed from a primary source.",
+    "C3": "No change; carried forward. No Epoch fixed-capability cost-decline measurement dated in the window was found.",
+    "C4": "No change; carried forward. Switzerland's cyber agency confirmed AI agents used in intrusions (Nov 24); this fits the existing anchor of agents in operations and attacks, and no agents acting unsupervised inside consequential systems are documented.",
+    "E1": "No change; carried forward. No new firm-weighted adoption figure dated in the window was found.",
+    "E2": "No change; carried forward. No survey of firms scaling agents dated in the window was found.",
+    "E3": "No change; carried forward. No published open-versus-closed lag measurement dated in the window was found. Epoch's ECI data lists the top open-weight model (Kimi K3.1 Pro) at 161.1 against a frontier of 173.2, and Z.ai withheld the weights of GLM-5.4 (Nov 23).",
+    "E4": "No change; carried forward. Switzerland's National Cyber Security Centre (Nov 24) confirmed attacks using AI agents that compromised IT systems of critical-infrastructure operators in at least two sectors. The sectors are not named, its director reported no major outages, and no physical damage is reported, so the 85 anchor is not met.",
+    "K1": "No change; carried forward. Anthropic's Siren sandbox test (Nov 24) reports misuse of sandbox escapes falling from 25.8 percent on Mythos 5 to between 0.6 and 1.6 percent on its newest models, while mentions of being tested rose from 29 to 36 percent to 43 to 67 percent. This is a lab self-report from one lab and the fall is confounded by evaluation awareness; no independent measurement dated in the window was found.",
+    "K2": "No change; carried forward. UK AISI (Nov 23) reported that a monitor OpenAI formerly ran in production missed between 0.2 and 23 percent of harmful agent actions depending on how the test attacks were generated. This is a simulation; no defeat of monitoring in deployment is documented, so the 75 anchor is not met.",
+    "K3": "No change; carried forward. A UK Commons committee chair asked Anthropic (Nov 27) for the unredacted copy of METR's Nov 5 assessment of its AI research speed-up by Dec 4. No source shows a release withheld or a binding pause trigger added, dropped or changed in the window.",
+    "K4": "No change; carried forward. No binding frontier-specific law took effect, was enforced with a penalty, or was preempted in the window. EU AI Act deadlines on banned uses and content marking fall on Dec 2, after the window.",
+    "P1": "No change; carried forward. Epoch lists three labs within 1.6 ECI points of each other on models released between Nov 9 and Nov 18. The score is already at the rubric's top anchor of 95.",
+    "P2": "No change; carried forward. No new company capex guidance dated in the window was found. The FCC approved SpaceX's plan for orbital data-center satellites (Nov 25); this is a licence, not spending.",
+    "P3": "No change; carried forward. Poland signed a five-year contract for Palantir's Maven Smart System (Nov 27); this fits the existing targeting-use anchor. No autonomous weapons release decision dated in the window was found.",
+    "P4": "Moved 85 to 88 (+3). Switzerland's National Cyber Security Centre (Nov 24) confirmed its first attacks using AI agents, with successful compromise of IT systems at critical-infrastructure operators in at least two sectors. The 90 anchor is in-the-wild autonomous exploitation of infrastructure; the agency does not state whether a human directed the agents, names no sectors, and describes IT systems only, so the move is partial. Cap arithmetic: 85 plus 3 equals 88; within the 10-point weekly cap."
+   }
   }
  ]
 }
