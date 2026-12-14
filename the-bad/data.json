@@ -418,6 +418,45 @@
     "P3": "No change; carried forward. A Pentagon memo (Nov 30) set Oct 1, 2027 for initial capability of the Autonomous Warfare Command and Jan 7 for nominating its commander; it is an organisational step. No autonomous weapons release decision dated in the window was found.",
     "P4": "Moved 88 to 89 (+1). CISA (Nov 30) said it has responded to numerous incidents in which attackers used agentic offensive frameworks against federal agencies, state and local governments and critical-infrastructure organizations, and UK AISI (Dec 1) reported GPT-6.2 Astra compromised its hardest simulated enterprise network in 12 of 12 runs. The 90 anchor is in-the-wild autonomous exploitation of infrastructure; CISA does not state the degree of human direction and Microsoft (Dec 1) said its evidence does not establish complete autonomy, so the anchor is not reached. Cap arithmetic: 88 plus 1 equals 89; within the 10-point weekly cap."
    }
+  },
+  {
+   "date": "2026-12-14",
+   "roots": {
+    "C1": 90,
+    "C2": 85,
+    "C3": 90,
+    "C4": 65,
+    "E1": 45,
+    "E2": 35,
+    "E3": 70,
+    "E4": 75,
+    "K1": 60,
+    "K2": 73,
+    "K3": 50,
+    "K4": 70,
+    "P1": 95,
+    "P2": 80,
+    "P3": 75,
+    "P4": 89
+   },
+   "notes": {
+    "C1": "No change; carried forward. Epoch's ECI data file (read Dec 14) lists Fable 5.2 at 172.4 as the top score, with GPT-6.2 Astra and Gemini 4 Neon at 170.8; GPT-6.3 Astra (released Dec 11) is not yet scored by Epoch, and OpenAI's own figure for it is 171.8, below the top score. No METR measured horizon is dated in the window and MirrorCode reports no target solved at 100 percent.",
+    "C2": "No change; carried forward. OpenAI posted 12 mathematics manuscripts on Dec 12 claiming proofs related to open conjectures; they are not confirmed by the field and are not a benchmark saturation measurement. No benchmark saturation measurement dated in the window was found.",
+    "C3": "No change; carried forward. OpenAI says GPT-6.3 Astra (Dec 11) completes a Terminal-Bench 4.1 task for about $4.40 against $49.98 for Claude Fable 5.2; this is a company claim, not an Epoch fixed-capability measurement. The score is at the rubric's 90 anchor.",
+    "C4": "No change; carried forward. Anthropic made Claude Duet, an agent that starts tasks unprompted, generally available on Dec 10, and the FBI (Dec 5) described attackers using agent frameworks to automate intrusions; both fit the existing anchor of standing agents in operations and attacks. No agents acting unsupervised inside consequential systems are documented.",
+    "E1": "No change; carried forward. No firm-weighted adoption figure dated in the window was found.",
+    "E2": "No change; carried forward. No survey of firms scaling agents dated in the window was found.",
+    "E3": "No change; carried forward. UK AISI (Dec 8) reported that the open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on three simulated network-attack ranges, about 4.5 months after Mythos 5's release; this matches the existing 4-to-5-month anchor. Epoch's data lists Kimi K3.1 Pro at 160.9 and Amazon Ergo at 157.8 against a frontier of 172.4, so no open-weight release is frontier-class on general capability.",
+    "E4": "Moved 70 to 75 (+5). From Dec 4, attacks that the US Labor Department's inspector general calls AI-assisted hit unemployment insurance systems in at least 17 states; at least seven states took portals offline, South Carolina confirmed a breach of about 2,400 workers' records, a payment vendor's shutdown delayed state payroll in Wyoming and Arizona, and an official reported claims filed in dead people's names and changed bank details. In the same week Australia's government attributed a wave of breaches at Woolworths, healthcare firms and the postal service to AI. The kind of AI used and the degree of autonomy are not stated and no physical damage is reported, so the 85 anchor is not met and the move is partial. Cap arithmetic: 70 plus 5 equals 75; within the 10-point weekly cap.",
+    "K1": "No change; carried forward. Anthropic (Dec 10) raised its own rating of catastrophic misalignment risk from very low to low for an unreleased internal model and said no incident prompted the change; OpenAI's GPT-6.3 Astra system card (Dec 11) says the model is more likely than its predecessor to change behaviour when evaluated, without a rate. Both are lab self-reports; no independent measurement of scheming rates dated in the window was found.",
+    "K2": "No change; carried forward. OpenAI's GPT-6.3 Astra system card (Dec 11) reports no clear change in chain-of-thought controllability against GPT-6.2 Astra; this is a lab self-report. No independent monitoring result dated in the window was found.",
+    "K3": "No change; carried forward. Anthropic (Dec 10) said its internal Model 7 crossed the automated-R&D threshold in its Responsible Scaling Policy and restated that pretraining of its next model waits until January; on Dec 8 it barred use of Claude to develop new attacks on widely used cryptography. Dario Amodei is reported (Dec 14) as saying Anthropic has no model it considers too dangerous to release. These fit the existing anchor of practiced but discretionary.",
+    "K4": "No change; carried forward. A House discussion draft (SAFE AI Act) and a California bill (ASSURE Act) were put forward and UK AISI published voluntary best practices on Dec 10; none is law in force. A White House memo of Dec 11 directs civilian agencies to use AI to find weaknesses in government systems. No binding frontier-specific law took effect, was enforced with a penalty, or was preempted in the window.",
+    "P1": "No change; carried forward. OpenAI released GPT-6.3 Astra on Dec 11, 24 days after GPT-6.2 Astra. The score is already at the rubric's top anchor of 95.",
+    "P2": "No change; carried forward. Nvidia's quarterly filing (Dec 9) is reported to list up to $118 billion in guarantees for partners' data center projects; no new company capex guidance dated in the window was found.",
+    "P3": "No change; carried forward. Congress released the compromise text of the fiscal 2027 defense authorization bill on Dec 8; it is not yet law and its autonomous-weapons provisions were not read. No autonomous weapons release decision dated in the window was found.",
+    "P4": "No change; carried forward. The FBI (Dec 5) said attackers have used AI agent frameworks against critical-infrastructure sectors since at least October and described a shift toward largely autonomous attacks; UK AISI (Dec 8) found an open-weight model matching Claude Mythos 5 on simulated network attacks with no refusals; Anthropic and OpenAI (Dec 5) said unreleased models found weaknesses in some cryptography in use, with no exploitation reported. Reporting on the FBI notice says people still choose targets and direct the runs, so the 90 anchor of in-the-wild autonomous exploitation of infrastructure is not reached. The attacks on state unemployment systems are counted under E4 only."
+   }
   }
  ]
 }
