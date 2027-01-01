@@ -69,6 +69,7 @@
   #doc .grid4 b{display:block;font-weight:500;font-size:15px;margin-bottom:4px}
   #doc .grid4 ul{padding-left:16px;margin:0;font-size:13px;color:var(--ink-2)}
   @media (max-width:640px){#doc .grid4{grid-template-columns:1fr 1fr}}
+  #site-foot{max-width:760px;margin:0 auto;padding:0 20px 48px;font-size:14px;color:var(--ink-2)}
   #info{position:absolute;right:16px;top:16px;width:300px;max-width:calc(100vw - 32px);background:var(--panel);box-shadow:0 2px 12px rgba(0,0,0,.08);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;display:none;backdrop-filter:blur(6px)}
   #info.on{display:block}
   #info .id{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-2)}
@@ -370,6 +371,8 @@
 
 <p style="margin-top:48px;font-size:14px;color:var(--ink-2)">The Bad is a companion to the <a href="../">Displacement Cascade Index</a>. Scoring rubric: <a href="rubric.md">rubric.md</a>. Data: <a href="data.json">data.json</a>.</p>
 </div>
+
+<footer id="site-foot">© 2027 Jay Niblick.</footer>
 
 
 <div id="bad"><div class="card"><button class="x" id="badX">Close</button><h2>The bad</h2><p class="sub">The destination the vines grow toward: an AI-driven event that changes the world for the worse and cannot be undone by the people who caused it. It has no single shape. These are the forms it could take, grouped by the path that leads there, with the figures showing how far along each path the preconditions have moved this week.</p><div id="paths"></div><p class="sub" style="margin-top:14px">Each path is a set of preconditions that must all hold at once. <em>Weakest</em> is the lowest precondition, the thing that has to move for the path to converge. <em>Geo mean</em> penalises any path with a precondition far from met. Neither is a probability.</p></div></div>
